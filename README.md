@@ -2,6 +2,8 @@
 
 A complete control system for the BCN3D Moveo robot arm with a modern web interface built with Next.js, ROS2 integration, and Arduino firmware.
 
+More robots: [ayuugoyal.tech/robotics](https://www.ayuugoyal.tech/robotics)
+
 ## Project Overview
 
 This project provides a full-stack solution for controlling the BCN3D Moveo robot arm with:
@@ -46,7 +48,7 @@ graph TD;
 ```bash
 # Clone the repository
 git clone https://github.com/ayuugoyal/bcn-3d-control-system.git
-cd bcn/moveo_ros2
+cd bcn-3d-control-system/moveo_ros2
 
 # Install dependencies
 sudo apt install -y ros-humble-rosbridge-suite
@@ -68,7 +70,7 @@ source install/setup.bash
 
 ```bash
 # Navigate to web interface directory
-cd bcn/bcn3d-moveo-control
+cd bcn-3d-control-system/bcn3d-moveo-control
 
 # Install dependencies
 pnpm install
@@ -84,7 +86,7 @@ pnpm run dev
 1. **Start the ROS2 nodes on Raspberry Pi**
 
 ```bash
-source ~/bcn/moveo_ros2/install/setup.bash
+source ~/bcn-3d-control-system/moveo_ros2/install/setup.bash
 ros2 launch moveo_bringup moveo_system_launch.py
 ```
 
@@ -132,3 +134,9 @@ Once connected, you can:
 - Provides UI for controlling the robot
 - Visualizes the robot in 3D
 - Shows system status and joint positions
+
+## License
+
+[Apache-2.0](LICENSE). The BCN3D Moveo arm design is by [BCN3D Technologies](https://github.com/BCN3D/BCN3D-Moveo).
+
+Made by [Ayush Goyal](https://www.ayuugoyal.tech) · [@ayuugoyal](https://x.com/ayuugoyal)
